@@ -28,7 +28,7 @@ This formalizes the core intuition: **division operations eventually dominate mu
 | [Quantitative Results](Quantitative-Results) | Formulas, bounds, growth rates |
 | [Theorem Roadmap](Theorem-Roadmap) | Dependency chain from foundations to global theorem |
 | [Concepts & Notation](Concepts-Notation) | Symbol reference and glossary |
-| [Interactive Visualization](cz_ms_cc_visualization) | Real-time Collatz sequence and chain structure visualization |
+| [Interactive Visualization](https://noya2012.github.io/collatz-formalization-coq/cz_ms_cc_visualization.html) | Real-time Collatz sequence and chain structure visualization |
 
 ---
 

@@ -176,7 +176,7 @@ After t macrosteps: advantage ≥ 2t
 
 Universal linear growth of R0 advantage.
 
-> 🔬 **[Interactive Visualization](cz_ms_cc_visualization)**: Visualize macrosteps, chain records, and R0 advantage on real Collatz sequences
+> 🔬 **[Interactive Visualization](https://noya2012.github.io/collatz-formalization-coq/cz_ms_cc_visualization.html)**: Visualize macrosteps, chain records, and R0 advantage on real Collatz sequences
 
 ---
 

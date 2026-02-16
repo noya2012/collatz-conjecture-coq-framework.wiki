@@ -163,4 +163,4 @@ This uniqueness enables precise counting and algebraic manipulation.
 
 ---
 
-> 🔬 **[Interactive Visualization](cz_ms_cc_visualization)**: Explore these formulas on real Collatz sequences with live statistics
+> 🔬 **[Interactive Visualization](https://noya2012.github.io/collatz-formalization-coq/cz_ms_cc_visualization.html)**: Explore these formulas on real Collatz sequences with live statistics

@@ -125,7 +125,7 @@ A macrostep is a pair of chains that:
 
 **Total advantage per macrostep**: d₀ + 1 ≥ 2
 
-> 🔬 **[Interactive Visualization](cz_ms_cc_visualization)**: See macrosteps and chain records in action on real Collatz sequences
+> 🔬 **[Interactive Visualization](https://noya2012.github.io/collatz-formalization-coq/cz_ms_cc_visualization.html)**: See macrosteps and chain records in action on real Collatz sequences
 
 ---
 
