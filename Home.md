@@ -68,4 +68,4 @@ Every positive integer has a unique (d, n) representation, transforming chaotic 
 
 All theorems are machine-checked in **Coq**. The proof chain builds from basic definitions through intermediate lemmas to the global theorem.
 
-See [Theorem Roadmap](Theorem-Roadmap) for the complete dependency structure.
+See [Theorem Roadmap](Theorem-Roadmap) for the complete dependency structure..
